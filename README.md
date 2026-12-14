@@ -1,5 +1,11 @@
 # The Universal 0–0 Singularity
 
+## Research note 260 — Structural number sequence
+
+The proposed 0–9 structural roles, including zero as nothing, point/line/triangle geometry, composite structures, inverse, addition, and opposition, are recorded with typed definitions, unresolved choices, and formalization tests in [Research note 260](RESEARCH_NOTE_260_STRUCTURAL_NUMBER_SEQUENCE.md). These assignments are conceptual proposals, not yet a proved algebra.
+
+---
+
 ## Research note 259 — Distributed transformation in a self-clock universe
 
 **Status:** Conceptual mathematical model; not an established cosmological theory.  
