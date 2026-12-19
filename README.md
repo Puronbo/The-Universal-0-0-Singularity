@@ -1,5 +1,13 @@
 # The Universal 0–0 Singularity
 
+## Research note 261 — Closure, space, reference, and causation
+
+The progression from relational closure and geometric interiors to spatial occupancy, coordinate reference, selected origins, and causal explanation is documented in [Research note 261](RESEARCH_NOTE_261_CLOSURE_SPACE_REFERENCE_AND_CAUSATION.md). It distinguishes established mathematical/physical results from proposed USRT principles and leaves absolute-origin and first-cause claims open.
+
+---
+
+# The Universal 0–0 Singularity
+
 ## Research note 260 — Structural number sequence
 
 The proposed 0–9 structural roles, including zero as nothing, point/line/triangle geometry, composite structures, inverse, addition, and opposition, are recorded with typed definitions, unresolved choices, and formalization tests in [Research note 260](RESEARCH_NOTE_260_STRUCTURAL_NUMBER_SEQUENCE.md). These assignments are conceptual proposals, not yet a proved algebra.
